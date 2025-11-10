@@ -1,0 +1,96 @@
+.controls-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 250px;
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.controls-panel h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  color: #333;
+  font-size: 16px;
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 8px;
+}
+
+.type-controls,
+.score-controls,
+.highlight-controls {
+  padding-bottom: 15px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.score-control {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.score-control label {
+  font-weight: bold;
+  color: #555;
+  font-size: 14px;
+}
+
+.score-control input {
+  width: 60px;
+  padding: 6px 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.score-control input:focus {
+  outline: none;
+  border-color: #4287f5;
+}
+
+.radio-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.radio-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #555;
+}
+
+.radio-label input[type="radio"] {
+  margin: 0;
+}
+
+.radio-label:has(input:disabled) {
+  color: #999;
+  cursor: not-allowed;
+}
+
+.reset-button {
+  padding: 12px 20px;
+  background-color: #4287f5;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+.reset-button:hover {
+  background-color: #336fd6;
+}
+
+.reset-button:active {
+  transform: translateY(1px);
+}
